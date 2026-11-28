@@ -1,6 +1,6 @@
 # Template file for 'sonic-terminal'
 pkgname=sonic-terminal
-version=26.08.3
+version=26.08.3.1
 revision=1
 build_style=cmake
 configure_args="-DKF6_HOST_TOOLING=/usr/lib/cmake
@@ -23,7 +23,7 @@ maintainer="nerdyslacker <karyan40024@gmail.com>"
 license="GPL-2.0-or-later"
 homepage="https://github.com/Sonic-DE/sonic-terminal"
 distfiles="https://github.com/Sonic-DE/sonic-terminal/archive/refs/tags/${version}.tar.gz"
-checksum=0d567f76ad20d21d97b018609a5b3c1604b1faa0bc3c096791bab59cfeccf73e
+checksum=1c935934832ada9d072fd9ca7c84316ae0cd105d6aabc651788c1f205383bf09
 provides="konsole-${version}_${revision}"
 conflicts="konsole"
 replaces="konsole>=0"
