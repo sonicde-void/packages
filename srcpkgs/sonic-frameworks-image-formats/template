@@ -1,7 +1,7 @@
 # Template file for 'sonic-frameworks-image-formats'
 pkgname=sonic-frameworks-image-formats
 version=6.31.0
-revision=3
+revision=4
 build_style=cmake
 configure_args="-DKIMAGEFORMATS_HEIF=ON -DKDE_INSTALL_QMLDIR=lib/qt6/qml
  -DKDE_INSTALL_QTPLUGINDIR=lib/qt6/plugins"
@@ -18,6 +18,8 @@ checksum=01645074425dec983aa0e28673e5ed88845f5487b918adfa7a1b207831f9ed14
 provides="kf6-kimageformats-${version}_${revision}"
 conflicts="kf6-kimageformats"
 replaces="kf6-kimageformats>=0"
+noverifyrdeps=yes
+noshlibprovides=yes
 
 do_check() {
 	cd build
